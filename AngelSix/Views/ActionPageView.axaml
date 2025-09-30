@@ -1,0 +1,37 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:AngelSix.ViewModels"
+             x:DataType="vm:ActionPageViewModel"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="AngelSix.Views.ActionPageView"
+             Background="{DynamicResource PrimaryBackground}"
+             Foreground="{DynamicResource PrimaryForeground}"
+             >
+    <Grid RowDefinitions="Auto,*">
+        <Grid Grid.Row="0" Name="HeaderGrid">
+            <StackPanel Margin="20" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Label HorizontalAlignment="Center" FontSize="26" FontWeight="Bold" Content="Actions"></Label>
+                <Label HorizontalAlignment="Center" FontSize="10" Content="Create and manage all actions that can be used in a process"></Label>
+            </StackPanel>
+        </Grid>
+        <Border Grid.Row="1" Padding="25">
+            <TabControl Grid.Row="1">
+                <TabItem Header="Print" IsSelected="True">
+                    <TextBlock Margin="5">This is tab 1 content</TextBlock>
+                </TabItem>
+                <TabItem Header="Custom Properties">
+                    <TextBlock Margin="5">This is tab 2 content</TextBlock>
+                </TabItem>
+                <TabItem Header="File Info"></TabItem>
+                <TabItem Header="Save Model As"></TabItem>
+                <TabItem Header="Save Drawing As"></TabItem>
+                <TabItem Header="Import File"></TabItem>
+                <TabItem Header="Drawing Templates"></TabItem>
+                <TabItem Header="Macros"></TabItem>
+            </TabControl>
+        </Border>
+        
+    </Grid>
+</UserControl>

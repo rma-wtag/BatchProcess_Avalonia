@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="AngelSix/App.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Controls/IconButton.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Controls/TabControl.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Controls/TabItem.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Styles/AppDefaultStyles.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/ActionPageView.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/HistoryPageView.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/HomePageView.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/MacrosPageView.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/MainWindow.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/ProcessPageView.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/ReporterPageView.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/SettingsPageView.axaml" value="AngelSix/AngelSix.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

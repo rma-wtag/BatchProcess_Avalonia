@@ -1,0 +1,74 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<Design.PreviewWith>
+		
+	</Design.PreviewWith>
+
+  <!-- Add Styles Here -->
+
+
+	<Style Selector="Window">
+	  <Setter Property="FontFamily" Value="{DynamicResource Route159}"></Setter>
+	</Style>
+
+	<Style Selector="Label.icon">
+	  <Setter Property="FontFamily" Value="{DynamicResource PhosphorFill}"></Setter>
+	</Style>
+
+  <!-- Base style for menu-btn applied to IconButton -->
+  <Style Selector=":is(IconButton)">
+	  <Setter Property="FontSize" Value="16"/>
+	  <Setter Property="CornerRadius" Value="10"/>
+	  <Setter Property="Foreground" Value="{DynamicResource PrimaryForeground}"/>
+	  <Setter Property="Background" Value="{DynamicResource PrimaryBackground}"/>
+	  <Setter Property="Padding" Value="10 8 10 5"/>
+	  <Setter Property="HorizontalAlignment" Value="Stretch"/>
+  </Style>
+
+  <!-- Make inner Label respond to hover -->
+  <Style Selector=":is(IconButton) Label">
+	  <Setter Property="RenderTransform" Value="scale(1)"/>
+  </Style>
+  <Style Selector=":is(IconButton):pointerover Label">
+	  <Setter Property="RenderTransform" Value="scale(1.1)"/>
+  </Style>
+
+  <!-- Change ContentPresenter background/foreground on hover -->
+  <Style Selector=":is(IconButton):pointerover /template/ ContentPresenter#PART_ContentPresenter">
+	  <Setter Property="Background" Value="{DynamicResource PrimaryHoverBackground}"/>
+	  <Setter Property="Foreground" Value="{DynamicResource PrimaryHoverForeground}"/>
+  </Style>
+
+  <!-- StackPanel margin inside -->
+  <Style Selector=":is(IconButton) StackPanel">
+	  <Setter Property="Margin" Value="5 0 0 0"/>
+  </Style>
+
+  <!-- Active state -->
+  <Style Selector=":is(IconButton).active /template/ ContentPresenter#PART_ContentPresenter">
+	  <Setter Property="Background" Value="{DynamicResource PrimaryActiveBackground}"/>
+  </Style>
+  
+  <Style Selector=":is(Button).navlogo-btn">
+	  <Setter Property="Background" Value="Transparent"/>
+	  <Setter Property="BorderThickness" Value="0"/>
+	  <Setter Property="Padding" Value="0"/>
+	  <Setter Property="CornerRadius" Value="0"/>
+	  <Setter Property="MinWidth" Value="0"/>
+	  <Setter Property="MinHeight" Value="0"/>
+	  <Setter Property="Focusable" Value="False"/>
+	  <Setter Property="Template">
+		  <ControlTemplate>
+			  <ContentPresenter
+				  Content="{TemplateBinding Content}"
+				  ContentTemplate="{TemplateBinding ContentTemplate}"
+				  HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+				  VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+				  Margin="{TemplateBinding Padding}"/>
+		  </ControlTemplate>
+	  </Setter>
+  </Style>
+  
+  
+	
+</Styles>

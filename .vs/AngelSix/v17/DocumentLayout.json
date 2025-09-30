@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|c:\\mahin\\tse learning\\main project\\angelsix\\angelsix\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|solutionrelative:angelsix\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|c:\\mahin\\tse learning\\main project\\angelsix\\angelsix\\styles\\appdefaultstyles.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|solutionrelative:angelsix\\styles\\appdefaultstyles.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|c:\\mahin\\tse learning\\main project\\angelsix\\angelsix\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|solutionrelative:angelsix\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|c:\\mahin\\tse learning\\main project\\angelsix\\angelsix\\angelsix.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|solutionrelative:angelsix\\angelsix.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|c:\\mahin\\tse learning\\main project\\angelsix\\angelsix\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8E37F00-E7E2-4F93-AD54-F0C92AEC9D8D}|AngelSix\\AngelSix.csproj|solutionrelative:angelsix\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "AngelSix\\Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "AngelSix\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-25T17:20:08.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDefaultStyles.axaml",
+              "DocumentMoniker": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\Styles\\AppDefaultStyles.axaml",
+              "RelativeDocumentMoniker": "AngelSix\\Styles\\AppDefaultStyles.axaml",
+              "ToolTip": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\Styles\\AppDefaultStyles.axaml",
+              "RelativeToolTip": "AngelSix\\Styles\\AppDefaultStyles.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-25T17:25:44.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AngelSix.csproj",
+              "DocumentMoniker": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\AngelSix.csproj",
+              "RelativeDocumentMoniker": "AngelSix\\AngelSix.csproj",
+              "ToolTip": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\AngelSix.csproj",
+              "RelativeToolTip": "AngelSix\\AngelSix.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T17:24:46.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\App.axaml",
+              "RelativeDocumentMoniker": "AngelSix\\App.axaml",
+              "ToolTip": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\App.axaml",
+              "RelativeToolTip": "AngelSix\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-25T17:27:14.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "AngelSix\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Mahin\\TSE Learning\\Main Project\\AngelSix\\AngelSix\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "AngelSix\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:19:55.859Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
