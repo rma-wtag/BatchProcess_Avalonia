@@ -61,6 +61,13 @@ namespace AngelSix
                     DataContext = services.GetRequiredService<MainWindowViewModel>()
                 };
             }
+            else if (ApplicationLifetime is ISingleViewApplicationLifetime singleViewPlatform)
+            {
+                singleViewPlatform.MainView = new MainView()
+                {
+                    DataContext = services.GetRequiredService<MainWindowViewModel>()
+                };
+            }
 
             base.OnFrameworkInitializationCompleted();
         }

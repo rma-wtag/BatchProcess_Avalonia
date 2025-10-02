@@ -14,6 +14,31 @@
 	<Style Selector="Label.icon">
 	  <Setter Property="FontFamily" Value="{DynamicResource PhosphorFill}"></Setter>
 	</Style>
+  
+	  <Style Selector="Label.h1">
+		  <Setter Property="FontSize" Value="34" />
+		  <Setter Property="FontWeight" Value="Black" />
+		  <Setter Property="Padding" Value="0" />
+		  <Setter Property="Margin" Value="0" />
+	  </Style>
+
+	  <Style Selector="Label.h2">
+		  <Setter Property="Padding" Value="0 0 8 0" />
+		  <Setter Property="FontWeight" Value="Black" />
+		  <Setter Property="FontSize" Value="20" />
+	  </Style>
+  
+  <Style Selector="ListBox">
+	  <Setter Property="Background" Value="{DynamicResource PrimaryBackgroundGradient}"></Setter>
+	  <Setter Property="BorderBrush" Value="{DynamicResource DefaultGradient}"></Setter>
+	  <Setter Property="BorderThickness" Value="{DynamicResource PrimaryBorderThickness}"></Setter>
+	  <Setter Property="CornerRadius" Value="3"></Setter>
+	  <Setter Property="Foreground" Value="{DynamicResource PrimaryForeground}"></Setter>
+  </Style>
+    
+  <Style Selector="ListBox:pointerover">
+	  <Setter Property="BorderBrush" Value="{DynamicResource HoverGradient}"></Setter>
+  </Style>
 
   <!-- Base style for menu-btn applied to IconButton -->
   <Style Selector=":is(IconButton)">

@@ -12,9 +12,8 @@ public partial class SettingsPageViewModel : PageViewModel
     [ObservableProperty]
     private List<string> _locationPaths;
 
-    public SettingsPageViewModel()
+    public SettingsPageViewModel() : base(ApplicationPageNames.Settings)
     {
-        PageName = ApplicationPageNames.Settings;
         LocationPaths = [
             @"C:\Users\Mahin\Downloads\TestActions",
             @"C:\Users\Mahin\Downloads\BatchProcess",

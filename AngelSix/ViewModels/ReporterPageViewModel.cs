@@ -3,14 +3,9 @@ using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace AngelSix.ViewModels;
 
-public partial class ReporterPageViewModel : PageViewModel
+public partial class ReporterPageViewModel() : PageViewModel(ApplicationPageNames.Reporter)
 {
     [ObservableProperty]
     private string _test = "Reporter";
-
-    public ReporterPageViewModel()
-    {
-        PageName = ApplicationPageNames.Reporter;
-    }
     
 }

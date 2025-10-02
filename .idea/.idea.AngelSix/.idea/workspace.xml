@@ -7,7 +7,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c3a2372-1e0c-44a2-aa6b-06aa1f865f48" name="Changes" comment="" />
+    <list default="true" id="3c3a2372-1e0c-44a2-aa6b-06aa1f865f48" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.AngelSix/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.AngelSix/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/App.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/App.axaml.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/Styles/AppDefaultStyles.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/Styles/AppDefaultStyles.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/ActionPageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/ActionPageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/HistoryPageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/HistoryPageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/HomePageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/HomePageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/MacrosPageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/MacrosPageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/PageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/PageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/ProcessPageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/ProcessPageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/ReporterPageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/ReporterPageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/ViewModels/SettingsPageViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/ViewModels/SettingsPageViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/Views/ActionPageView.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/Views/ActionPageView.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/Views/ActionPageView.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/Views/ActionPageView.axaml.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AngelSix/Views/MainWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/AngelSix/Views/MainWindow.axaml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,14 +31,19 @@
   <component name="DpaMonitoringSettings">
     <option name="firstShow" value="false" />
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/AngelSix/Controls/IconButton.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Controls/IconButton.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Controls/TabControl.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Controls/TabItem.axaml" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AngelSix/Data/ActionsTabName.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Data/ApplicationPageNames.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Factories/PageFactory.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/ViewModels/ActionPageViewModel.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AngelSix/ViewModels/ActionPrintViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/ViewModels/HistoryPageViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/ViewModels/HomePageViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/ViewModels/MacrosPageViewModel.cs" root0="FORCE_HIGHLIGHTING" />
@@ -33,12 +53,16 @@
     <setting file="file://$PROJECT_DIR$/AngelSix/ViewModels/SettingsPageViewModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/ActionPageView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/ActionPageView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AngelSix/Views/ActionPrintView.axaml" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AngelSix/Views/ActionPrintView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/HistoryPageView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/HistoryPageView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/HomePageView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/HomePageView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/MacrosPageView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/MacrosPageView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AngelSix/Views/MainView.axaml" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/AngelSix/Views/MainView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/ProcessPageView.axaml" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/ProcessPageView.axaml.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AngelSix/Views/ReporterPageView.axaml" root0="FORCE_HIGHLIGHTING" />
@@ -50,6 +74,9 @@
   &quot;associatedIndex&quot;: 1
 }</component>
   <component name="ProjectId" id="33ChKfYJyriXS7Wf6v6Y82DyM4L" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -59,6 +86,8 @@
     &quot;.NET Project.AngelSix.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -109,6 +138,10 @@
       <workItem from="1759115668504" duration="5811000" />
       <workItem from="1759122675209" duration="13974000" />
       <workItem from="1759200862390" duration="111000" />
+      <workItem from="1759291938984" duration="1243000" />
+      <workItem from="1759314227845" duration="762000" />
+      <workItem from="1759393874769" duration="951000" />
+      <workItem from="1759394966524" duration="3937000" />
     </task>
     <servers />
   </component>

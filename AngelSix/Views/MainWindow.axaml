@@ -9,6 +9,7 @@
         x:DataType="vm:MainWindowViewModel"
         Icon="/Assets/avalonia-logo.ico"
         RequestedThemeVariant="Dark"
+        WindowStartupLocation="CenterScreen"
         Title="AngelSix"
 		Height="800"
 		Width="1200">
