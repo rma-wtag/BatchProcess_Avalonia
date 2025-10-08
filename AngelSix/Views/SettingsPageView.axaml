@@ -6,11 +6,11 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              mc:Ignorable="d" d:DesignWidth="1400" d:DesignHeight="800"
              x:Class="AngelSix.Views.SettingsPageView"
-             Background="{DynamicResource PrimaryBackground}"
+             Background="Transparent"
              Foreground="{DynamicResource PrimaryForeground}">
     
     <Grid ColumnDefinitions="*,*" RowDefinitions="*,2*">
-        <Grid Grid.Row="0" Grid.ColumnSpan="2" Name="HeaderGrid">
+        <Grid Grid.Row="0" Grid.ColumnSpan="2" Margin="0 -20 0 0" Name="HeaderGrid">
             <Image Source="/Assets/Images/Settings_Background2.png" Stretch="UniformToFill" Height="160"></Image>
             <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
                 <Label HorizontalAlignment="Center" Content="Settings"></Label>

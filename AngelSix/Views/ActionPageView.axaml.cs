@@ -16,7 +16,7 @@ public partial class ActionPageView : UserControl
 
     private void ActionTab_OnSelectionChanged(object sender, SelectionChangedEventArgs e)
     {
-        OnTabChanged();
+        if (Equals(e.Source, ActionsTabControl)) OnTabChanged();
     }
 
     private void OnTabChanged()

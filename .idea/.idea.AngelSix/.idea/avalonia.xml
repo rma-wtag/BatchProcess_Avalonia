@@ -4,9 +4,13 @@
     <option name="projectPerEditor">
       <map>
         <entry key="AngelSix/App.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Controls/CheckBox.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Controls/CloseButton.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Controls/IconButton.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Controls/ListBoxItem.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Controls/TabControl.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Controls/TabItem.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Controls/ToggleButton.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Styles/AppDefaultStyles.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Views/ActionPageView.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Views/ActionPrintView.axaml" value="AngelSix/AngelSix.csproj" />
@@ -14,6 +18,7 @@
         <entry key="AngelSix/Views/HistoryPageView.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Views/MainView.axaml" value="AngelSix/AngelSix.csproj" />
         <entry key="AngelSix/Views/MainWindow.axaml" value="AngelSix/AngelSix.csproj" />
+        <entry key="AngelSix/Views/SettingsPageView.axaml" value="AngelSix/AngelSix.csproj" />
       </map>
     </option>
   </component>

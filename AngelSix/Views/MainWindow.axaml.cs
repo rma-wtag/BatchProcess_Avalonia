@@ -9,5 +9,10 @@ namespace AngelSix.Views
         {
             InitializeComponent();
         }
+        
+        private void CloseButton_Click(object sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            Close();
+        }
     }
 }

@@ -20,6 +20,8 @@
 				<MergeResourceInclude Source="/Controls/IconButton.axaml"></MergeResourceInclude>
 				<MergeResourceInclude Source="/Controls/TabControl.axaml"></MergeResourceInclude>
 				<MergeResourceInclude Source="/Controls/TabItem.axaml"></MergeResourceInclude>
+				<MergeResourceInclude Source="/Controls/CheckBox.axaml"></MergeResourceInclude>
+				<MergeResourceInclude Source="/Controls/ToggleButton.axaml"></MergeResourceInclude>
 			</ResourceDictionary.MergedDictionaries>
 		</ResourceDictionary>
 		<LinearGradientBrush x:Key="HoverGradient" StartPoint="0%, 0%" EndPoint="100%, 0%">

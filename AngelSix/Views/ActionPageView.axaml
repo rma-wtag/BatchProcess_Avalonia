@@ -5,20 +5,20 @@
              xmlns:local="clr-namespace:AngelSix.Views"
              xmlns:vm="clr-namespace:AngelSix.ViewModels"
              x:DataType="vm:ActionPageViewModel"
-             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             mc:Ignorable="d" d:DesignWidth="1400" d:DesignHeight="800"
              x:Class="AngelSix.Views.ActionPageView"
-             Background="{DynamicResource PrimaryBackground}"
+             Background="Transparent"
              Foreground="{DynamicResource PrimaryForeground}"
              >
     <Grid RowDefinitions="Auto,*">
         <Grid Grid.Row="0" Name="HeaderGrid">
-            <StackPanel Margin="20" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel Margin="20 0 20 20" HorizontalAlignment="Center" VerticalAlignment="Center">
                 <Label HorizontalAlignment="Center" FontSize="26" FontWeight="Bold" Content="Actions"></Label>
                 <Label HorizontalAlignment="Center" FontSize="10" Content="Create and manage all actions that can be used in a process"></Label>
             </StackPanel>
         </Grid>
         <Border Grid.Row="1" Padding="25">
-            <TabControl  Name="ActionsTabControl" Grid.Row="1" SelectionChanged="ActionTab_OnSelectionChanged">
+            <TabControl  Name="ActionsTabControl" Grid.Row="1" SelectionChanged="ActionTab_OnSelectionChanged" Padding="0 15 0 0 ">
                 <TabItem Header="Print" IsSelected="True">
                     <local:ActionPrintView />
                 </TabItem>
